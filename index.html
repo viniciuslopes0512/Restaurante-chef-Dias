@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chef Dias | Aroma e Sabor</title>
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="logo.png" alt="Logo Chef Dias" class="logo-img">
+                    <div>Chef Dias <span>.</span></div>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#about">O Chef</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Reservas</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <span>&#9776;</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Aroma e Sabor</h1>
+            <p>Uma experiência gastronômica minimalista onde cada ingrediente conta uma história.</p>
+            <a href="#contact" class="btn">Reservar Mesa</a>
+        </div>
+    </section>
+
+      <section id="about" class="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <h2 class="section-title">A Arte do Chef Dias</h2>
+                <p>O Chef Dias Aroma e Sabor é um popular restaurante em São Caetano do Sul/SP, focado em comida caseira e refeições executivas de alta qualidade, que se destaca por seu forte serviço de pratos clássicos da culinária brasileira, como Baby Beef, Bife Ancho e Parmegiana, oferecendo uma opção de comida bem temperada e variada para o almoço diário na região.</p>
+                <br>
+            </div>
+                
+            <div class="about-img reveal">
+                <video autoplay muted loop playsinline controls>
+                    <source src="video restaurante.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;" class="reveal">
+                <h2 class="section-title">Nossos Destaques</h2>
+                <p>Curadoria de sabores intensos.</p>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item reveal">
+                    <h3>Parmegiana Especial</h3>
+                    <p>Baby beef à parmegiana coberto com muçarela, catupiry e molho de tomate 100% natural, acompanhado de arroz e batata frita</p>
+                    <span class="dish-price">R$ 44,99</span>
+                </div>
+                <div class="menu-item reveal">
+                    <h3>Bife Acebolado</h3>
+                    <p>Baby beef grelhado coberto com cebola caramelizada, acompanhado de ovo, arroz, batata frita  feijão</p>
+                    <span class="dish-price">R$ 34,00</span>
+                </div>
+                <div class="menu-item reveal">
+                    <h3>Cocada Do Chef</h3>
+                    <p>Cocada cremosa servida com sorvete de creme e calda de maracujá</p>
+                    <span class="dish-price">R$ 19,90</span>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;" class="reveal">
+                <a href="#" class="btn" style="background-color: var(--cor-secundaria); border-color: var(--cor-secundaria);">Ver Menu Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="reservation">
+        <div class="container reveal">
+            <h2>Faça sua Reserva</h2>
+            <p>Garanta seu lugar em nossa mesa.</p>
+
+            <form class="reservation-form" action="https://formspree.io/f/xrbnwrra" method="POST">
+                <div class="form-group">
+                    <input type="text" name="nome" placeholder="Seu Nome" required>
+                </div>
+                <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <input type="date" name="data" required>
+                    <input type="time" name="hora" required>
+                </div>
+                <div class="form-group">
+                    <select name="pessoas">
+                        <option value="2 Pessoas">2 Pessoas</option>
+                        <option value="4 Pessoas">4 Pessoas</option>
+                        <option value="6+ Pessoas">6+ Pessoas</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Confirmar Reserva</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <h3>Chef Dias | Aroma e Sabor</h3>
+            <p>Rua Joaquim Nabuco, 31 - Santo Antonio, São Caetano do Sul, SP</p>
+            <p>(11) 99839-2019</p>
+            <br>
+            <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2023 Chef Dias. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
