@@ -43,52 +43,49 @@
         </div>
     </section>
 
-      <section id="about" class="about">
-    <div class="container">
-        <div class="about-grid">
-            <div class="about-text reveal">
-                <h2 class="section-title">A Arte do Chef Dias</h2>
-                <p>O Chef Dias Aroma e Sabor é um popular restaurante em São Caetano do Sul/SP, focado em comida caseira e refeições executivas de alta qualidade, que se destaca por seu forte serviço de pratos clássicos da culinária brasileira, como Baby Beef, Bife Ancho e Parmegiana, oferecendo uma opção de comida bem temperada e variada para o almoço diário na região.</p>
-                <br>
-            </div>
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <h2 class="section-title">A Arte do Chef Dias</h2>
+                    <p>O Chef Dias Aroma e Sabor é um popular restaurante em São Caetano do Sul/SP, focado em comida caseira e refeições executivas de alta qualidade, que se destaca por seu forte serviço de pratos clássicos da culinária brasileira, como Baby Beef, Bife Ancho e Parmegiana, oferecendo uma opção de comida bem temperada e variada para o almoço diário na região.</p>
+                    <br>
+                </div>
                 
-            <div class="about-img reveal">
-                <video autoplay muted loop playsinline controls>
-                    <source src="video restaurante.mp4" type="video/mp4">
-                    Seu navegador não suporta a tag de vídeo.
-                </video>
+                <div class="about-img reveal">
+                    <video autoplay muted loop playsinline controls>
+                        <source src="video restaurante.mp4" type="video/mp4">
+                        Seu navegador não suporta a tag de vídeo.
+                    </video>
+                </div>
             </div>
         </div>
-    </div>
     </section>
 
     <section id="menu" class="menu-section">
         <div class="container">
             <div style="text-align: center; margin-bottom: 50px;" class="reveal">
                 <h2 class="section-title">Nossos Destaques</h2>
-                <p>Curadoria de sabores intensos.</p>
             </div>
 
             <div class="menu-grid">
                 <div class="menu-item reveal">
                     <h3>Parmegiana Especial</h3>
                     <p>Baby beef à parmegiana coberto com muçarela, catupiry e molho de tomate 100% natural, acompanhado de arroz e batata frita</p>
-                    <span class="dish-price">R$ 44,99</span>
+                   
                 </div>
                 <div class="menu-item reveal">
-                    <h3>Bife Acebolado</h3>
-                    <p>Baby beef grelhado coberto com cebola caramelizada, acompanhado de ovo, arroz, batata frita  feijão</p>
-                    <span class="dish-price">R$ 34,00</span>
+                    <h3>Baby Bife</h3>
+                    <p>Baby beef grelhado coberto com cebola caramelizada, acompanhado de ovo, arroz, batata frita e feijão</p>
                 </div>
                 <div class="menu-item reveal">
                     <h3>Cocada Do Chef</h3>
                     <p>Cocada cremosa servida com sorvete de creme e calda de maracujá</p>
-                    <span class="dish-price">R$ 19,90</span>
                 </div>
             </div>
             
             <div style="text-align: center; margin-top: 40px;" class="reveal">
-                <a href="#" class="btn" style="background-color: var(--cor-secundaria); border-color: var(--cor-secundaria);">Ver Menu Completo</a>
+                <a href="https://chefediasaromaesabor.menulegal.app" target="_blank" class="btn" style="background-color: var(--cor-secundaria); border-color: var(--cor-secundaria);">Ver Menu Completo</a>
             </div>
         </div>
     </section>
@@ -97,22 +94,27 @@
         <div class="container reveal">
             <h2>Faça sua Reserva</h2>
             <p>Garanta seu lugar em nossa mesa.</p>
+            <p style="font-size: 0.9rem; margin-top: 5px;">Almoço: 11:00 às 14:30 (Segunda a Sábado)</p>
 
-            <form class="reservation-form" action="https://formspree.io/f/xrbnwrra" method="POST">
+            <form class="reservation-form" action="https://formspree.io/f/xrbnwrra" method="POST" id="bookingForm">
                 <div class="form-group">
                     <input type="text" name="nome" placeholder="Seu Nome" required>
                 </div>
+                
                 <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
-                    <input type="date" name="data" required>
-                    <input type="time" name="hora" required>
+                    <input type="email" name="email" placeholder="Seu E-mail" required>
+                    <input type="tel" name="telefone" placeholder="Seu WhatsApp" required>
                 </div>
+
+                <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <input type="date" name="data" id="dateInput" required>
+                    <input type="time" name="hora" id="timeInput" required>
+                </div>
+                
                 <div class="form-group">
-                    <select name="pessoas">
-                        <option value="2 Pessoas">2 Pessoas</option>
-                        <option value="4 Pessoas">4 Pessoas</option>
-                        <option value="6+ Pessoas">6+ Pessoas</option>
-                    </select>
+                    <input type="number" name="pessoas" id="peopleInput" placeholder="Nº de Pessoas (Máx 20)" min="1" max="20" required>
                 </div>
+                
                 <button type="submit" class="btn">Confirmar Reserva</button>
             </form>
         </div>
@@ -122,7 +124,19 @@
         <div class="container footer-content">
             <h3>Chef Dias | Aroma e Sabor</h3>
             <p>Rua Joaquim Nabuco, 31 - Santo Antonio, São Caetano do Sul, SP</p>
-            <p>(11) 99839-2019</p>
+            
+            <p style="margin-top: 10px;">
+                <a href="https://api.whatsapp.com/send/?phone=5511998392019&text=Olá%21+Quero+fazer+um+pedido+e+quero+mais+informações.&type=phone_number&app_absent=0" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                    <span style="font-size: 1.2rem;">&#128222;</span> (11) 99839-2019
+                </a>
+            </p>
+            
+            <p style="margin-top: 10px;">
+                <a href="https://www.instagram.com/chefdias.aromaesabor/" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                    <span style="font-size: 1.2rem;">&#128247;</span> @chefdias.aromaesabor
+                </a>
+            </p>
+            
             <br>
             <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2023 Chef Dias. Todos os direitos reservados.</p>
         </div>
